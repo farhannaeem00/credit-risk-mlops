@@ -1,23 +1,53 @@
-# artifacts / data
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+kaggle.json
+.dvc/config.local
+
+# Data and generated model artifacts
+data/
 artifact/
+artifacts/
 *.csv
 !config/*.csv
 mlruns/
 mlartifacts/
+models/
+*.joblib
+*.pkl
 
-# python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.venv/
-venv/
-.env
-
-# secrets
-kaggle.json
-.dvc/config.local
-data/
-
+# Runtime logs
 logs/
+*.log
 
-artifact/
+# Build output
+build/
+dist/
+wheels/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
